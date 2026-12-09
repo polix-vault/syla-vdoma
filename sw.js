@@ -1,5 +1,5 @@
 /* Service worker: сторінка — спочатку мережа (щоб оновлення доходили), решта — з кешу. Зовнішні запити не кешуються. */
-const CACHE = 'sila-vdoma-shell-v3';
+const CACHE = 'sila-vdoma-shell-v6';
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', './index.html', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png'])).then(() => self.skipWaiting()).catch(() => self.skipWaiting()));
 });
